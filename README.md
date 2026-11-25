@@ -4,7 +4,7 @@ An AI-powered Product Management copilot that assists with product discovery, PR
 
 ## Prototype
 
-Explore the live prototype: [Open ProductCopilot in Google AI Studio](https://ai.studio/apps/b4903e33-4500-46ae-b662-eb9ac3ac6b1b)
+Explore the live prototype: [Open ProductCopilot in Google AI Studio](https://ai.studio/apps/b4903e33-4500-46ae-b662-eb9ac3ac6b1b?fullscreenApplet=true)
 
 ## What it helps with
 
